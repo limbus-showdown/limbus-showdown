@@ -1,0 +1,417 @@
+.stagger-threshold-line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #fdd835; /* Yellow color */
+    z-index: 1; /* Ensures the line is drawn on top of the health bar fill */
+    box-shadow: 0 0 2px black; /* Adds a little visibility */
+}
+
+body {
+    background-color: #282c34;
+    color: white;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.battlefield {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.combatant-card {
+    background-color: #454a54;
+    border: 1px solid #666;
+    border-radius: 8px;
+    padding: 15px;
+    width: 400px;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.combatant-card.reversed {
+    align-items: flex-end;
+}
+
+.stat-bar {
+    background-color: #333;
+    border-radius: 5px;
+    margin: 10px 0;
+    position: relative;
+    height: 25px;
+    width: 100%;
+    border: 1px solid #555;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background-color: #d32f2f; /* Red for HP */
+    transition: width 0.3s ease-in-out;
+}
+
+.bar-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px black;
+}
+
+.stagger-indicator {
+    background-color: #fdd835;
+    color: black;
+    text-align: center;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.statuses {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.combatant-card.reversed .statuses {
+    justify-content: flex-end;
+}
+
+
+.status-tag {
+    background-color: #616161;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 0.8em;
+    color: white;
+    text-transform: capitalize;
+}
+.status-tag.burn { background-color: #ef6c00; }
+.status-tag.poise { background-color: #1e88e5; }
+.status-tag.bleed { background-color: #c62828; }
+
+
+/* --- Center Column and Controls --- */
+.center-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    flex-grow: 1;
+}
+
+.controls {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.controls button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #00897b;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.controls button:disabled {
+    background-color: #4db6ac;
+    cursor: not-allowed;
+}
+
+.controls button:hover:not(:disabled) {
+    background-color: #00695c;
+}
+
+.winner-message {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #ffca28;
+}
+
+/* --- NEW: Clash Display Styles --- */
+.clash-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    min-height: 120px;
+}
+
+@keyframes float-up-and-fade {
+    0% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+}
+
+.damage-floater-container {
+    position: absolute;
+    top: -25px; /* Start the floaters slightly above the card */
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10;
+    pointer-events: none; /* Allows clicks to pass through */
+}
+
+.damage-floater {
+    position: relative;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #fdd835;
+    color: #212121;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 1.4em;
+    font-weight: bold;
+    z-index: 10;
+    border: 2px solid white;
+    box-shadow: 0 0 5px black;
+    animation: float-up-and-fade 3.0s ease-out forwards;
+}
+
+.clash-vs-text {
+    font-size: 1.8em; /* Slightly smaller to make room */
+    font-weight: bold;
+    color: #ffca28;
+    line-height: 1; /* Tighter line height */
+}
+
+.clash-center-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.clash-iteration-count {
+    color: #bdbdbd;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+.clash-participant {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.clash-participant.reversed {
+    align-items: flex-end;
+}
+
+.clash-coins-container {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 5px;
+    /* CHANGE: Default to right-to-left for the left-side unit */
+    flex-direction: row-reverse;
+}
+
+/* CHANGE: Override for the right-side unit to be left-to-right */
+.clash-participant.reversed .clash-coins-container {
+    flex-direction: row;
+}
+
+
+/* This makes the loser's entire panel faded and non-interactive */
+.clash-participant.loser {
+    opacity: 0.4;
+    filter: grayscale(80%);
+}
+
+/* This overrides the default coin colors for the loser to be monochrome */
+.clash-participant.loser .clash-coin {
+    background-color: #555 !important;
+    border-color: #333 !important;
+}
+
+/* Ensure used coins in the winner's panel are slightly faded but still colored */
+.clash-participant.winner .clash-coin.heads,
+.clash-participant.winner .clash-coin.tails {
+    opacity: 0.6;
+}
+
+/* The existing unused style works perfectly for coins that haven't attacked yet */
+.clash-coin.unused {
+    background-color: #bdbdbd;
+}
+
+
+/* --- (Keep all your existing CSS) --- */
+/* MODIFIED: Updated to better handle the text inside */
+.clash-coin {
+    width: 16px;  /* Slightly larger to fit text */
+    height: 16px;
+    border-radius: 50%;
+    border: 1px solid #333;
+    transition: background-color 0.3s ease;
+    /* Flex properties to center the number */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* Positioning context for the number */
+}
+
+/* NEW: Styles for the number rendered on the coin */
+.coin-number {
+    color: black;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 1;
+    /* Add a subtle shadow to make the number pop against different coin colors */
+    text-shadow: 0px 0px 3px white, 0px 0px 3px white;
+    user-select: none; /* Prevents the number from being highlighted */
+}
+
+/* NEW: Style for coins that are lost during a clash. */
+.clash-coin.broken {
+    background-color: #424242; /* Dark grey */
+    border-color: #212121;
+}
+
+/* Make the number on a broken coin faded */
+.clash-coin.broken .coin-number {
+    opacity: 0.5;
+}
+
+.clash-coin.heads { background-color: #ffca28; }
+.clash-coin.tails { background-color: #8d6e63; }
+.clash-coin.unused { background-color: #ff0000; }
+
+.clash-skill-name {
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    margin-bottom: 5px;
+}
+
+.clash-power-details {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.clash-participant.reversed .clash-power-details {
+    flex-direction: row-reverse;
+}
+
+.clash-coin-power {
+    font-size: 1em;
+    color: #bdbdbd;
+}
+
+.clash-final-power {
+    font-size: 3em;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* --- Sin Affinity Colors --- */
+.sin-wrath { background-color: #b71c1c; }
+.sin-lust { background-color: #f57c00; }
+.sin-sloth { background-color: #fbc02d; }
+.sin-gluttony { background-color: #388e3c; }
+.sin-gloom { background-color: #0288d1; }
+.sin-pride { background-color: #1565c0; }
+.sin-envy { background-color: #6a1b9a; }
+
+
+.event-log {
+    margin-top: 30px;
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.log-content {
+    height: 300px;
+    overflow-y: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9em;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.controls-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.controls-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.playback-controls {
+    display: flex;
+    gap: 15px;
+    background-color: #3a3f4a;
+    padding: 10px 20px;
+    border: 1px solid #555;
+    border-radius: 8px;
+}
+
+.playback-controls legend {
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+.playback-controls label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.controls button:disabled {
+    background-color: #4db6ac;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+@keyframes shake-horizontal {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-3px); }
+    20%, 40%, 60%, 80% { transform: translateX(3px); }
+}
+
+.shake {
+    animation: shake-horizontal 0.4s cubic-bezier(.36,.07,.19,.97) both;
+}

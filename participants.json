@@ -1,0 +1,294 @@
+{
+  "liu_ishmael": {
+    "name": "Liu Ishmael",
+    "type": "sinner",
+    "hp": 229,
+    "sp": 0,
+    "staggerThresholds": [0.65, 0.35, 0.15],
+    "resistances": {
+      "physical": { "Blunt": 0.5, "Pierce": 2.0 },
+      "sin": { "Gloom": 0.75, "Lust": 2.0, "Sloth": 2.0 }
+    },
+    "sanityBehavior": {
+      "onClashWin": { "baseValue": 10, "growth": 0.20 }
+    },
+    "skills": {
+      "skill1": {
+        "name": "Red Kick",
+        "physicalType": "Blunt",
+        "sinType": "Lust",
+        "basePower": 4,
+        "coinCount": 2,
+        "coinPower": 3,
+        "effects": [
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "burn", "value": 1 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "burn", "value": 1 },
+          { "type": "coinPowerBonus", "statusId": "burn", "threshold": 3, "value": 1, "maxValue": 2 }
+        ]
+      },
+      "skill2": {
+        "name": "Frontal Assault",
+        "physicalType": "Blunt",
+        "sinType": "Wrath",
+        "basePower": 4,
+        "coinCount": 3,
+        "coinPower": 4,
+        "effects": [
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "burn", "value": 1 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "burn", "value": 1 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 2, "statusId": "burn", "count": 2, "conditions": [{ "statusId": "burn", "threshold": 6 }] },
+          { "type": "coinPowerBonus", "statusId": "burn", "threshold": 6, "value": 1, "maxValue": 2 }
+        ]
+      },
+      "skill3": {
+        "name": "Inner Gate Elbow Strike",
+        "physicalType": "Blunt",
+        "sinType": "Envy",
+        "basePower": 3,
+        "coinCount": 4,
+        "coinPower": 3,
+        "effects": [
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "burn", "value": 1 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "burn", "value": 1 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 2, "statusId": "burn", "count": 2 },
+          { "type": "damageBonus", "value": 0.5, "conditions": [{ "statusId": "burn", "threshold": 6 }, { "statusId": "burn_count", "threshold": 1 }] },
+          {
+            "type": "status",
+            "trigger": "After Attack",
+            "coinIndex": 3,
+            "statusId": "plus_coin_boost",
+            "value": 1,
+            "conditionLogic": "OR",
+            "conditions": [{ "statusId": "staggered" }, { "statusId": "defeated" }]
+          }
+        ]
+      }
+    }
+  },
+  "blazing_liu_ishmael": {
+    "name": "Liu Ishmael - Blazing",
+    "type": "sinner",
+    "hp": 229,
+    "sp": 0,
+    "staggerThresholds": [0.65, 0.35, 0.15],
+    "resistances": {
+      "physical": { "Blunt": 0.5, "Pierce": 2.0 },
+      "sin": { "Gloom": 0.75, "Lust": 2.0, "Sloth": 2.0 }
+    },
+    "sanityBehavior": {
+      "onClashWin": { "baseValue": 10, "growth": 0.20 }
+    },
+    "skills": {
+      "skill1": {
+        "name": "Crimson Kick",
+        "physicalType": "Blunt",
+        "sinType": "Lust",
+        "basePower": 4,
+        "coinCount": 2,
+        "coinPower": 3,
+        "effects": [
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "burn", "value": 4 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "burn", "count": 2 },
+          { "type": "coinPowerBonus", "statusId": "burn", "threshold": 3, "value": 1, "maxValue": 2 }
+        ]
+      },
+      "skill2": {
+        "name": "Flaming Assault",
+        "physicalType": "Blunt",
+        "sinType": "Wrath",
+        "basePower": 4,
+        "coinCount": 3,
+        "coinPower": 4,
+        "effects": [
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "burn", "value": 3 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "burn", "value": 3 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 2, "statusId": "burn", "count": 4, "conditions": [{ "statusId": "burn", "threshold": 6 }] },
+          { "type": "coinPowerBonus", "statusId": "burn", "threshold": 6, "value": 1, "maxValue": 2 }
+        ]
+      },
+      "skill3": {
+        "name": "Soul-Incinerating Elbow Strike",
+        "physicalType": "Blunt",
+        "sinType": "Envy",
+        "basePower": 3,
+        "coinCount": 4,
+        "coinPower": 3,
+        "effects": [
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "burn", "value": 3 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "burn", "value": 3 },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 2, "statusId": "burn", "count": 4 },
+          { "type": "damageBonus", "value": 0.5, "conditionLogic": "AND" ,"conditions": [{ "statusId": "burn", "threshold": 6 }, { "statusId": "burn_count", "threshold": 6 }] },
+          {
+            "type": "status",
+            "trigger": "After Attack",
+            "coinIndex": 3,
+            "statusId": "plus_coin_boost",
+            "value": 1,
+            "conditionLogic": "OR",
+            "conditions": [{ "statusId": "staggered" }, { "statusId": "defeated" }, { "statusId": "burn", "threshold": 12 }]
+          }
+        ]
+      }
+    }
+  },
+  "pequod_yi_sang": {
+    "name": "Pequod First Mate Yi Sang",
+    "type": "sinner",
+    "hp": 200,
+    "sp": 0,
+    "staggerThresholds": [0.65, 0.35, 0.15],
+    "resistances": {
+      "physical": { "Pierce": 0.5, "Slash": 2.0 },
+      "sin": { "Sloth": 0.75, "Envy": 2.0, "Gloom": 2.0}
+    },
+    "sanityBehavior": {
+      "onClashWin": { "baseValue": 10, "growth": 0.20 }
+    },
+    "skills": {
+      "skill1": {
+        "name": "Impale",
+        "physicalType": "Pierce",
+        "sinType": "Pride",
+        "basePower": 3,
+        "coinCount": 2,
+        "coinPower": 4,
+        "effects": [
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "count": 2, "target": "self" },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "bleed", "value": 2 }
+        ]
+      },
+      "skill2": {
+        "name": "Relentless Stabbing",
+        "physicalType": "Pierce",
+        "sinType": "Envy",
+        "basePower": 4,
+        "coinCount": 2,
+        "coinPower": 4,
+        "effects": [
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "count": 2, "target": "self" },
+          { "type": "clashPowerBonus", "trigger": "On Use", "value": 3, "conditions": [{ "statusId": "poise", "threshold": 5 }] },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "poise", "value": 2, "target": "self" },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "bleed", "value": 1 },
+          { "type": "reuseCoin", "trigger": "On Crit", "coinIndex": 1, "maxReuses": 3 }
+        ]
+      },
+      "skill3": {
+        "name": "Ambush",
+        "physicalType": "Pierce",
+        "sinType": "Gluttony",
+        "basePower": 4,
+        "coinCount": 2,
+        "coinPower": 6,
+        "effects": [
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "value": 5, "target": "self" },
+          { "type": "coinPowerBonus", "statusId": "poise", "threshold": 7, "value": 1, "maxValue": 1, "conditions": [{ "statusId": "poise", "threshold": 7 }] },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "poise", "count": 2, "target": "self" },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "bleed", "value": 4 },
+          { "type": "status", "trigger": "On Crit", "coinIndex": 1, "statusId": "bleed", "count": 6 }
+        ]
+      }
+    }
+  },
+  "pequod_yi_sang_nebulizer": {
+    "name": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "type": "sinner",
+    "hp": 200,
+    "sp": 0,
+    "staggerThresholds": [0.65, 0.35, 0.15],
+    "resistances": {
+      "physical": { "Pierce": 0.5, "Slash": 2.0 },
+      "sin": { "Sloth": 0.75, "Envy": 2.0, "Gloom": 2.0}
+    },
+    "sanityBehavior": {
+      "onClashWin": { "baseValue": 10, "growth": 0.20 }
+    },
+    "skills": {
+      "skill1": {
+        "name": "Impale",
+        "physicalType": "Pierce",
+        "sinType": "Pride",
+        "basePower": 3,
+        "coinCount": 2,
+        "coinPower": 4,
+        "effects": [
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "count": 5, "target": "self" },
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "value": 3, "target": "self" },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "bleed", "value": 2 }
+        ]
+      },
+      "skill2": {
+        "name": "Relentless Stabbing",
+        "physicalType": "Pierce",
+        "sinType": "Envy",
+        "basePower": 4,
+        "coinCount": 2,
+        "coinPower": 4,
+        "effects": [
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "count": 5, "target": "self" },
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "value": 3, "target": "self" },
+          { "type": "clashPowerBonus", "trigger": "On Use", "value": 3, "conditions": [{ "statusId": "poise", "threshold": 5 }] },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "poise", "value": 2, "target": "self" },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "bleed", "value": 1 },
+          { "type": "reuseCoin", "trigger": "On Crit", "coinIndex": 1, "maxReuses": 3 }
+        ]
+      },
+      "skill3": {
+        "name": "Ambush",
+        "physicalType": "Pierce",
+        "sinType": "Gluttony",
+        "basePower": 4,
+        "coinCount": 2,
+        "coinPower": 6,
+        "effects": [
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "value": 8, "target": "self" },
+          { "type": "status", "trigger": "On Use", "statusId": "poise", "count": 3, "target": "self" },
+          { "type": "coinPowerBonus", "statusId": "poise", "threshold": 7, "value": 1, "maxValue": 1, "conditions": [{ "statusId": "poise", "threshold": 7 }] },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 0, "statusId": "poise", "count": 2, "target": "self" },
+          { "type": "status", "trigger": "On Hit", "coinIndex": 1, "statusId": "bleed", "value": 4 },
+          { "type": "status", "trigger": "On Crit", "coinIndex": 1, "statusId": "bleed", "count": 6 }
+        ]
+      }
+    }
+  },
+  "ganger_strong": {
+    "name": "Enraged Ganger",
+    "type": "enemy",
+    "hp": 250,
+    "sp": 0,
+    "staggerThresholds": [0.5, 0.25],
+    "resistances": {
+      "physical": { "Slash": 0.75, "Pierce": 1.5 },
+      "sin": { "Wrath": 0.5, "Envy": 2.0 }
+    },
+    "sanityBehavior": {
+      "onClashWin": { "baseValue": 10, "growth": 0.20 },
+      "onClashLose": { "baseValue": 5, "growth": 0.10 }
+    },
+    "skills": {
+      "skill1": { "name": "Mutilate", "physicalType": "Slash", "sinType": "Wrath", "basePower": 2, "coinCount": 2, "coinPower": 4 },
+      "skill2": { "name": "Impale", "physicalType": "Pierce", "sinType": "Lust", "basePower": 8, "coinCount": 1, "coinPower": 10 },
+      "skill3": { "name": "Frenzied Strike", "physicalType": "Slash", "sinType": "Envy", "basePower": 3, "coinCount": 4, "coinPower": 3 }
+    }
+  },
+  "vergilius_fraud": {
+    "name": "Vergilius, The Red Fraud",
+    "type": "enemy",
+    "hp": 700,
+    "sp": 0,
+    "staggerThresholds": [0.5, 0.25],
+    "resistances": {
+      "physical": { },
+      "sin": { }
+    },
+    "sanityBehavior": {
+      "onClashWin": { "baseValue": 10, "growth": 0.20 },
+      "onClashLose": { "baseValue": 5, "growth": 0.10 }
+    },
+    "skills": {
+      "skill1": { "name": "Scorching Incision", "physicalType": "Slash", "sinType": "Wrath", "basePower": 3, "coinCount": 3, "coinPower": 1 },
+      "skill2": { "name": "I Shall Open the Path", "physicalType": "Slash", "sinType": "Wrath", "basePower": 2, "coinCount": 3, "coinPower": 2 },
+      "skill3": { "name": "Silence", "physicalType": "Slash", "sinType": "Wrath", "basePower": 2, "coinCount": 4, "coinPower": 2 }
+    }
+  }
+}
+

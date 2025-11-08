@@ -1,0 +1,170 @@
+{
+  "burn": {
+    "id": "burn",
+    "name": "Burn",
+    "type": "Debuff",
+    "properties": {
+      "hasPotency": true,
+      "hasCount": true
+    },
+    "behavior": {
+      "onEndOfTurn": {
+        "effect": "damage",
+        "damageSource": "potency",
+        "message": "🔥 {targetName} takes {damage} damage from Burn.",
+        "canStagger": true
+      },
+      "decay": "count"
+    }
+  },
+  "burn_count": {
+    "id": "burn_count",
+    "name": "Burn Count",
+    "type": "Debuff",
+    "isMetaStatus": true
+  },
+  "plus_coin_boost": {
+    "id": "plus_coin_boost",
+    "name": "Plus Coin Boost",
+    "type": "Buff",
+    "properties": {
+      "hasPotency": true,
+      "hasCount": false
+    },
+    "behavior": {
+      "modifyStat": {
+        "stat": "coinPower",
+        "valueSource": "potency"
+      },
+      "decay": "onTurnStart"
+    }
+  },
+  "staggered": {
+    "id": "staggered",
+    "name": "Staggered",
+    "type": "Debuff",
+    "isMetaStatus": true
+  },
+  "defeated": {
+    "id": "defeated",
+    "name": "Defeated",
+    "type": "Debuff",
+    "isMetaStatus": true
+  },
+  "bleed": {
+    "id": "bleed",
+    "name": "Bleed",
+    "type": "Debuff",
+    "properties": {
+      "hasPotency": true,
+      "hasCount": true
+    },
+    "behavior": {
+      "onClashIteration": {
+        "effect": "fixedDamage",
+        "damageSource": "potency",
+        "message": "🩸 {targetName} takes {damage} damage from Bleed due to the clash.",
+        "canStagger": false
+      },
+      "onAttackCoin": {
+        "effect": "fixedDamage",
+        "damageSource": "potency",
+        "message": "🩸 {targetName} takes {damage} damage from Bleed from an attack coin.",
+        "canStagger": false
+      },
+      "decay": {
+        "onClashIteration": 1,
+        "onAttackCoin": 1
+      }
+    }
+  },
+  "tremor": {
+    "id": "tremor",
+    "name": "Tremor",
+    "type": "Debuff",
+    "properties": {
+      "hasPotency": true,
+      "hasCount": true
+    },
+    "behavior": {
+      "onBurst": {
+        "effect": "raiseStaggerThreshold",
+        "valueSource": "potency"
+      },
+      "decay": {
+        "onTurnEnd": 1
+      }
+    }
+  },
+  "rupture": {
+    "id": "rupture",
+    "name": "Rupture",
+    "type": "Debuff",
+    "properties": {
+      "hasPotency": true,
+      "hasCount": true
+    },
+    "behavior": {
+      "onHit": {
+        "effect": "fixedDamage",
+        "damageSource": "potency",
+        "message": "💔 {targetName} takes {damage} damage from Rupture.",
+        "canStagger": true
+      },
+      "decay": {
+        "onHit": 1
+      }
+    }
+  },
+  "sinking": {
+    "id": "sinking",
+    "name": "Sinking",
+    "type": "Debuff",
+    "properties": {
+      "hasPotency": true,
+      "hasCount": true
+    },
+    "behavior": {
+      "onHit": {
+        "effect": "spDamage",
+        "damageSource": "potency",
+        "message": "💧 {targetName} loses {damage} SP from Sinking."
+      },
+      "decay": {
+        "onHit": 1
+      }
+    }
+  },
+  "poise": {
+    "id": "poise",
+    "name": "Poise",
+    "type": "Buff",
+    "properties": {
+      "hasPotency": true,
+      "hasCount": true
+    },
+    "behavior": {
+      "modifyCritChance": {
+        "chancePerPotency": 0.05
+      },
+      "decay": {
+        "onCrit": 1,
+        "onTurnEnd": 1
+      }
+    }
+  },
+  "charge": {
+    "id": "charge",
+    "name": "Charge",
+    "type": "Buff",
+    "properties": {
+      "hasPotency": false,
+      "hasCount": true
+    },
+    "behavior": {
+      "decay": {
+        "onTurnEnd": 1
+      }
+    }
+  }
+}

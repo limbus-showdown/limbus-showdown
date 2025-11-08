@@ -1,0 +1,2334 @@
+[
+  {
+    "type": "TURN_START",
+    "turnNumber": 1
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 0,
+    "staggerDuration": 0,
+    "statuses": []
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 700,
+    "sp": 0,
+    "staggerDuration": 0,
+    "statuses": []
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "physicalType": "Pierce",
+    "sinType": "Envy"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "I Shall Open the Path",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 1,
+    "newCount": 5
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 4,
+    "newCount": 5
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 8,
+    "powerB": 6
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 4,
+    "powerB": 4
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 12,
+    "powerB": 4
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 4,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 8,
+    "powerB": 4
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 16,
+    "spLoss": 6,
+    "winnerNewSp": 16,
+    "loserNewSp": -6
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 9,
+    "newHp": 691
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 2,
+    "count": 0,
+    "newPotency": 6,
+    "newCount": 5
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": false,
+    "damage": 12,
+    "newHp": 679
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 1,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 2
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 16,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 679,
+    "sp": -6,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 1,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "physicalType": "Pierce",
+    "sinType": "Envy"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Scorching Incision",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 6,
+    "newCount": 8
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 9,
+    "newCount": 8
+  },
+  {
+    "type": "ON_USE_EFFECT",
+    "userName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "effectDescription": "gains +3 Clash Power."
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 4
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 1 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 678,
+    "newSp": -6
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 4
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 4
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 14,
+    "spLoss": 6,
+    "winnerNewSp": 30,
+    "loserNewSp": -12
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": false,
+    "damage": 8,
+    "newHp": 670
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 2,
+    "count": 0,
+    "newPotency": 11,
+    "newCount": 8
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 14,
+    "newHp": 656
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 1,
+    "newCount": 1
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 2
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": false,
+    "damage": 16,
+    "newHp": 640
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 2,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 3
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 30,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 640,
+    "sp": -12,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 2,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Impale",
+    "physicalType": "Pierce",
+    "sinType": "Pride"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Silence",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 11,
+    "newCount": 11
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 14,
+    "newCount": 11
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 4
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 2 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 638,
+    "newSp": -12
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 4
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 4,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 7,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 16,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -18
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": false,
+    "damage": 7,
+    "newHp": 631
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 13,
+    "newHp": 618
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 2,
+    "count": 0,
+    "newPotency": 2,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 4
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 618,
+    "sp": -18,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 2,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Ambush",
+    "physicalType": "Pierce",
+    "sinType": "Gluttony"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Scorching Incision",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 8,
+    "count": 0,
+    "newPotency": 22,
+    "newCount": 9
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 3,
+    "newPotency": 22,
+    "newCount": 12
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 18,
+    "powerB": 4
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 2 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 616,
+    "newSp": -18
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 18,
+    "powerB": 3
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 18,
+    "powerB": 3
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 14,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -24
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 13,
+    "newHp": 603
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 2,
+    "newPotency": 22,
+    "newCount": 14
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 21,
+    "newHp": 582
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 4,
+    "count": 0,
+    "newPotency": 4,
+    "newCount": 1
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 0,
+    "count": 6,
+    "newPotency": 4,
+    "newCount": 7
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 5
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 582,
+    "sp": -24,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 6,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Impale",
+    "physicalType": "Pierce",
+    "sinType": "Pride"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Silence",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 22,
+    "newCount": 16
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 25,
+    "newCount": 16
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 4 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 578,
+    "newSp": -24
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 6
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 4 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 574,
+    "newSp": -24
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 4 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 570,
+    "newSp": -24
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 4,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 4 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 566,
+    "newSp": -24
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 16,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -30
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 8,
+    "newHp": 558
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 13,
+    "newHp": 545
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 2,
+    "count": 0,
+    "newPotency": 6,
+    "newCount": 3
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 6
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 545,
+    "sp": -30,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 6,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Impale",
+    "physicalType": "Pierce",
+    "sinType": "Pride"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Silence",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 25,
+    "newCount": 18
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 28,
+    "newCount": 18
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 6
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 6 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 539,
+    "newSp": -30
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 6 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 533,
+    "newSp": -30
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 7,
+    "powerB": 4
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 6 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 527,
+    "newSp": -30
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 4,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 16,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -36
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 8,
+    "newHp": 519
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 13,
+    "newHp": 506
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 2,
+    "count": 0,
+    "newPotency": 2,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 7
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 506,
+    "sp": -36,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 2,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "RESHUFFLE_DECK",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "physicalType": "Pierce",
+    "sinType": "Envy"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Silence",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 28,
+    "newCount": 20
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 31,
+    "newCount": 20
+  },
+  {
+    "type": "ON_USE_EFFECT",
+    "userName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "effectDescription": "gains +3 Clash Power."
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 4
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 2 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 504,
+    "newSp": -36
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 4,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 16,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -42
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 9,
+    "newHp": 495
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 2,
+    "count": 0,
+    "newPotency": 33,
+    "newCount": 20
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 14,
+    "newHp": 481
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 1,
+    "newCount": 1
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 2
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 19,
+    "newHp": 462
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 2,
+    "newCount": 1
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 1
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 24,
+    "newHp": 438
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 3,
+    "newCount": 1
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 0
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 28,
+    "newHp": 410
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 4,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 8
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 410,
+    "sp": -42,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 4,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Impale",
+    "physicalType": "Pierce",
+    "sinType": "Pride"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Silence",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 33,
+    "newCount": 19
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 36,
+    "newCount": 19
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 4
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 4 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 406,
+    "newSp": -42
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 4,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 16,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -45
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 8,
+    "newHp": 398
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 13,
+    "newHp": 385
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 2,
+    "count": 0,
+    "newPotency": 2,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 9
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 385,
+    "sp": -45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 2,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Impale",
+    "physicalType": "Pierce",
+    "sinType": "Pride"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "Silence",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 36,
+    "newCount": 21
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 39,
+    "newCount": 21
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 2 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 383,
+    "newSp": -45
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 4
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 4,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 16,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -45
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 8,
+    "newHp": 375
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 13,
+    "newHp": 362
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 2,
+    "count": 0,
+    "newPotency": 2,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 10
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 362,
+    "sp": -45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 2,
+        "count": 0
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "physicalType": "Pierce",
+    "sinType": "Envy"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "I Shall Open the Path",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 39,
+    "newCount": 23
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 42,
+    "newCount": 23
+  },
+  {
+    "type": "ON_USE_EFFECT",
+    "userName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "effectDescription": "gains +3 Clash Power."
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 2 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 360,
+    "newSp": -45
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Bleed",
+    "reason": "used up"
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 15,
+    "powerB": 2
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 14,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -45
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 9,
+    "newHp": 351
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 2,
+    "count": 0,
+    "newPotency": 44,
+    "newCount": 23
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": false,
+    "isCrit": true,
+    "damage": 9,
+    "newHp": 342
+  },
+  {
+    "type": "STAGGER",
+    "targetName": "Vergilius, The Red Fraud",
+    "newLevel": 1,
+    "newVulnerability": 2,
+    "wasAlreadyStaggered": false
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 1,
+    "newCount": 1
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 2
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 28,
+    "newHp": 314
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 2,
+    "newCount": 1
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 1
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 38,
+    "newHp": 276
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 3,
+    "newCount": 1
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 0
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 48,
+    "newHp": 228
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 4,
+    "newCount": 1
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 11
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 228,
+    "sp": -45,
+    "staggerDuration": 1,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 12,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "type": "ACTION_SKIPPED",
+    "combatantName": "Vergilius, The Red Fraud",
+    "reason": "Staggered"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 8,
+    "count": 0,
+    "newPotency": 52,
+    "newCount": 17
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 3,
+    "newPotency": 52,
+    "newCount": 20
+  },
+  {
+    "type": "UNOPPOSED_ATTACK",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "skillName": "Ambush"
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 2,
+    "sinRes": 1,
+    "finalMultiplier": 2.4,
+    "isStaggered": true
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 26,
+    "newHp": 202
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 2,
+    "newPotency": 52,
+    "newCount": 22
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 43,
+    "newHp": 159
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 4,
+    "count": 0,
+    "newPotency": 8,
+    "newCount": 1
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 0,
+    "count": 6,
+    "newPotency": 8,
+    "newCount": 7
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 12
+  },
+  {
+    "type": "STATUS_FADE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "statusName": "Stagger",
+    "reason": "recovered"
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 159,
+    "sp": -45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 12,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Impale",
+    "physicalType": "Pierce",
+    "sinType": "Pride"
+  },
+  {
+    "type": "SKILL_SELECT",
+    "combatantName": "Vergilius, The Red Fraud",
+    "skillName": "I Shall Open the Path",
+    "physicalType": "Slash",
+    "sinType": "Wrath"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 52,
+    "newCount": 24
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 55,
+    "newCount": 24
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 1,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 8 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 151,
+    "newSp": -45
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 2,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 8 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 143,
+    "newSp": -45
+  },
+  {
+    "type": "CLASH_ITERATION",
+    "iteration": 3,
+    "combatantAName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "combatantBName": "Vergilius, The Red Fraud",
+    "powerA": 11,
+    "powerB": 2
+  },
+  {
+    "type": "STATUS_TRIGGER",
+    "message": "🩸 {targetName} takes 8 damage from Bleed due to the clash.",
+    "targetName": "Vergilius, The Red Fraud",
+    "newHp": 135,
+    "newSp": -45
+  },
+  {
+    "type": "CLASH_WIN",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "loserName": "Vergilius, The Red Fraud",
+    "spGain": 14,
+    "spLoss": 6,
+    "winnerNewSp": 45,
+    "loserNewSp": -45
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 1,
+    "sinRes": 1,
+    "finalMultiplier": 1.2,
+    "isStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 8,
+    "newHp": 127
+  },
+  {
+    "type": "STAGGER",
+    "targetName": "Vergilius, The Red Fraud",
+    "newLevel": 2,
+    "newVulnerability": 2.5,
+    "wasAlreadyStaggered": false
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 33,
+    "newHp": 94
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 2,
+    "count": 0,
+    "newPotency": 10,
+    "newCount": 4
+  },
+  {
+    "type": "TURN_START",
+    "turnNumber": 13
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "hp": 200,
+    "sp": 45,
+    "staggerDuration": 0,
+    "statuses": [
+      {
+        "id": "poise",
+        "potency": 60,
+        "count": 22
+      }
+    ]
+  },
+  {
+    "type": "COMBATANT_STATE",
+    "combatantName": "Vergilius, The Red Fraud",
+    "hp": 94,
+    "sp": -45,
+    "staggerDuration": 1,
+    "statuses": [
+      {
+        "id": "bleed",
+        "potency": 12,
+        "count": 4
+      }
+    ]
+  },
+  {
+    "type": "ACTION_SKIPPED",
+    "combatantName": "Vergilius, The Red Fraud",
+    "reason": "Staggered"
+  },
+  {
+    "type": "RESHUFFLE_DECK",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 0,
+    "count": 5,
+    "newPotency": 55,
+    "newCount": 26
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 3,
+    "count": 0,
+    "newPotency": 58,
+    "newCount": 26
+  },
+  {
+    "type": "ON_USE_EFFECT",
+    "userName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "skillName": "Relentless Stabbing",
+    "effectDescription": "gains +3 Clash Power."
+  },
+  {
+    "type": "UNOPPOSED_ATTACK",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "skillName": "Relentless Stabbing"
+  },
+  {
+    "type": "ATTACK_PHASE_START",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  },
+  {
+    "type": "RESISTANCE_INFO",
+    "defenderName": "Vergilius, The Red Fraud",
+    "physicalRes": 2.5,
+    "sinRes": 1,
+    "finalMultiplier": 3,
+    "isStaggered": true
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 1,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 24,
+    "newHp": 70
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "statusId": "poise",
+    "statusName": "Poise",
+    "value": 2,
+    "count": 0,
+    "newPotency": 60,
+    "newCount": 26
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 36,
+    "newHp": 34
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 11,
+    "newCount": 4
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 2
+  },
+  {
+    "type": "ATTACK_COIN_HIT",
+    "attackerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "defenderName": "Vergilius, The Red Fraud",
+    "coinIndex": 2,
+    "wasHeads": true,
+    "isCrit": true,
+    "damage": 48,
+    "newHp": 0
+  },
+  {
+    "type": "STATUS_APPLIED",
+    "targetName": "Vergilius, The Red Fraud",
+    "statusId": "bleed",
+    "statusName": "Bleed",
+    "value": 1,
+    "count": 0,
+    "newPotency": 12,
+    "newCount": 4
+  },
+  {
+    "type": "COIN_REUSE",
+    "combatantName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++",
+    "coinIndex": 2,
+    "reusesLeft": 1
+  },
+  {
+    "type": "BATTLE_END",
+    "winnerName": "Pequod First Mate Yi Sang but he's smoking that Nebulizer++"
+  }
+]
